@@ -1,0 +1,31 @@
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <!-- Re-plan every 1 second -->
+        <RateController hz="1.0"> 
+          <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+        </RateController>
+        <!-- Follow the path computed by A* -->
+        <FollowPath path="{path}" controller_id="FollowPath"/>
+      </PipelineSequence>
+
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree" service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree" service_name="global_costmap/clear_entirely_global_costmap"/>
+            <!-- FIXED: Wait 0.5s so the costmap can re-fill before the next action -->
+            <Wait wait_duration="0.5"/>
+          </Sequence>
+          <Spin spin_dist="1.57"/>
+          <!-- FIXED: Reduced wait from 5s to 2s to prevent timeout errors -->
+          <Wait wait_duration="2.0"/>
+          <!-- FIXED: Increased speed to 0.1 to ensure the robot actually moves -->
+          <BackUp backup_dist="0.15" backup_speed="0.1"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

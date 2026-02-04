@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: replanning_strategies
+Version: 0.0.1
+Summary: Comparative study of periodic vs event-triggered replanning in ROS 2 Nav2
+Maintainer: user
+Maintainer-email: user@todo.todo
+License: Apache-2.0
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

@@ -1,0 +1,3 @@
+[console_scripts]
+obstacle_monitor = replanning_strategies.obstacle_monitor_node:main
+simple_sim = replanning_strategies.simple_sim_node:main

@@ -1,0 +1,44 @@
+[0.327s] Invoking command in '/home/zach/ros_pro_ws/build/replanning_strategies': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/zach/ros_pro_ws/build/replanning_strategies/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zach/ros_pro_ws/install/replanning_strategies/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zach/ros_pro_ws/build/replanning_strategies/build --no-deps symlink_data
+[0.463s] running develop
+[0.534s] running egg_info
+[0.534s] creating replanning_strategies.egg-info
+[0.540s] writing replanning_strategies.egg-info/PKG-INFO
+[0.540s] writing dependency_links to replanning_strategies.egg-info/dependency_links.txt
+[0.540s] writing entry points to replanning_strategies.egg-info/entry_points.txt
+[0.540s] writing requirements to replanning_strategies.egg-info/requires.txt
+[0.540s] writing top-level names to replanning_strategies.egg-info/top_level.txt
+[0.540s] writing manifest file 'replanning_strategies.egg-info/SOURCES.txt'
+[0.555s] reading manifest file 'replanning_strategies.egg-info/SOURCES.txt'
+[0.556s] writing manifest file 'replanning_strategies.egg-info/SOURCES.txt'
+[0.567s] running build_ext
+[0.567s] Creating /home/zach/ros_pro_ws/install/replanning_strategies/lib/python3.12/site-packages/replanning-strategies.egg-link (link to .)
+[0.568s] Installing obstacle_monitor script to /home/zach/ros_pro_ws/install/replanning_strategies/lib/replanning_strategies
+[0.568s] Installing simple_sim script to /home/zach/ros_pro_ws/install/replanning_strategies/lib/replanning_strategies
+[0.568s] 
+[0.568s] Installed /home/zach/ros_pro_ws/build/replanning_strategies
+[0.568s] running symlink_data
+[0.568s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index
+[0.568s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index/resource_index
+[0.568s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index/resource_index/packages
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/resource/replanning_strategies -> /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index/resource_index/packages
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/package.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies
+[0.568s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/launch/periodic_replanning.launch.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/launch/event_triggered_replanning.launch.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/launch/pure_nav.launch.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+[0.568s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/config/fastdds.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+[0.568s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/config/nav2_params.yaml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/config/nav2_default_view.rviz -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+[0.569s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/behavior_trees
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/behavior_trees/periodic_replanning.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/behavior_trees
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/behavior_trees/event_triggered_replanning.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/behavior_trees
+[0.569s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/worlds
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/worlds/experiment_world.sdf -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/worlds
+[0.569s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/urdf
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/urdf/robot.urdf -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/urdf
+[0.569s] creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/maps/map.pgm -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/maps/map.yaml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+[0.569s] symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/maps/generate_map.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+[0.583s] Invoked command in '/home/zach/ros_pro_ws/build/replanning_strategies' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/zach/ros_pro_ws/build/replanning_strategies/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zach/ros_pro_ws/install/replanning_strategies/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zach/ros_pro_ws/build/replanning_strategies/build --no-deps symlink_data

@@ -1,0 +1,42 @@
+running develop
+running egg_info
+creating replanning_strategies.egg-info
+writing replanning_strategies.egg-info/PKG-INFO
+writing dependency_links to replanning_strategies.egg-info/dependency_links.txt
+writing entry points to replanning_strategies.egg-info/entry_points.txt
+writing requirements to replanning_strategies.egg-info/requires.txt
+writing top-level names to replanning_strategies.egg-info/top_level.txt
+writing manifest file 'replanning_strategies.egg-info/SOURCES.txt'
+reading manifest file 'replanning_strategies.egg-info/SOURCES.txt'
+writing manifest file 'replanning_strategies.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/zach/ros_pro_ws/install/replanning_strategies/lib/python3.12/site-packages/replanning-strategies.egg-link (link to .)
+Installing obstacle_monitor script to /home/zach/ros_pro_ws/install/replanning_strategies/lib/replanning_strategies
+Installing simple_sim script to /home/zach/ros_pro_ws/install/replanning_strategies/lib/replanning_strategies
+
+Installed /home/zach/ros_pro_ws/build/replanning_strategies
+running symlink_data
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index/resource_index
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index/resource_index/packages
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/resource/replanning_strategies -> /home/zach/ros_pro_ws/install/replanning_strategies/share/ament_index/resource_index/packages
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/package.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/launch/periodic_replanning.launch.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/launch/event_triggered_replanning.launch.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/launch/pure_nav.launch.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/launch
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/config/fastdds.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/config/nav2_params.yaml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/config/nav2_default_view.rviz -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/config
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/behavior_trees
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/behavior_trees/periodic_replanning.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/behavior_trees
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/behavior_trees/event_triggered_replanning.xml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/behavior_trees
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/worlds
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/worlds/experiment_world.sdf -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/worlds
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/urdf
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/urdf/robot.urdf -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/urdf
+creating /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/maps/map.pgm -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/maps/map.yaml -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps
+symbolically linking /home/zach/ros_pro_ws/build/replanning_strategies/maps/generate_map.py -> /home/zach/ros_pro_ws/install/replanning_strategies/share/replanning_strategies/maps

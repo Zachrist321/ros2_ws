@@ -1,0 +1,35 @@
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithEventReplanning">
+        <Selector>
+           <!-- Step 1: Check if current path is still valid (no obstacles) -->
+           <IsPathValid path="{path}"/>
+           <!-- Step 2: If invalid, use A* (GridBased) to find a new path -->
+           <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+        </Selector>
+        <!-- Step 3: Drive along the path -->
+        <FollowPath path="{path}" controller_id="FollowPath"/>
+      </PipelineSequence>
+
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <!-- Clear maps if the robot is stuck -->
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree" service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree" service_name="global_costmap/clear_entirely_global_costmap"/>
+            <!-- Essential: Wait 1s for the costmap to receive fresh Lidar data -->
+            <Wait wait_duration="1.0"/>
+          </Sequence>
+          <!-- Recovery: Spin 90 degrees to clear sensors -->
+          <Spin spin_dist="1.57"/>
+          <!-- Recovery: Wait for a moment -->
+          <Wait wait_duration="2.0"/>
+          <!-- Recovery: Back up slightly (speed increased to 0.1 to prevent stalling) -->
+          <BackUp backup_dist="0.15" backup_speed="0.1"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>
